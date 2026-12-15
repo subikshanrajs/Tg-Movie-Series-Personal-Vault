@@ -1,0 +1,18 @@
+[Unit]
+Description=Movie library bot
+After=network-online.target
+
+[Service]
+WorkingDirectory=/home/USER/moviebot
+ExecStart=/home/USER/moviebot/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+User=USER
+# 4 GB machine: leave headroom for the OS
+Environment=MALLOC_ARENA_MAX=2
+Environment=PYTHONUNBUFFERED=1
+MemoryHigh=3G
+MemoryMax=3500M
+
+[Install]
+WantedBy=multi-user.target

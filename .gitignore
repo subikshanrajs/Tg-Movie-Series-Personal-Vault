@@ -1,0 +1,49 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.egg-info/
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+
+# Channel JSON exports
+*.json
+*.json.bak
+
+# Generated catalog files and state
+data.py
+data.py.*
+library.json*
+tmdb_meta.jsonl
+tmdb_cache.json
+
+# Audit, report, and working text files
+titles.txt
+suspects.txt
+unparsed.txt
+variants.txt
+tmdb_unmatched.txt
+groups.txt
+groups_fixes.txt
+strip.txt
+duplicates.txt
+users.xlsx
+library_*.xlsx
+
+# Backups and temporary files
+backup_*/
+*.bak
+*.tmp
+*.swp
+*.swo
